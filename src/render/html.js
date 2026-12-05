@@ -1,3 +1,4 @@
+import { enhanceHtml } from './presentation.js';
 // Self-contained, XSS-safe HTML report drawn as a library catalogue drawer of index cards.
 import { esc, pl, prettyDate } from '../util.js';
 import { VERSION } from '../version.js';
@@ -100,7 +101,7 @@ function vars(t) {
  * Self-contained HTML report.
  * @param {Report} rep
  */
-export function toHtml(rep) {
+function raw_toHtml(rep) {
   const figs = rep.figures.map((f, i) => `<div class="fig${i === 0 ? ' hero' : ''}"><b>${esc(f.value)}${i === 0 ? '<small>/100</small>' : ''}</b><span>${esc(f.label)}</span></div>`).join('');
   return `<!DOCTYPE html>
 <html lang="en">
@@ -237,3 +238,5 @@ ${bundleBlock(rep)}
 </html>
 `;
 }
+
+export function toHtml(...args) { return enhanceHtml(raw_toHtml(...args)); }
