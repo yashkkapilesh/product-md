@@ -1,0 +1,39 @@
+name: 'product-md'
+description: 'Validate a product.md context folder (product, personas, metrics, strategy, decisions). Readiness score, SARIF.'
+author: 'yashkkapilesh'
+branding:
+  icon: 'book-open'
+  color: 'blue'
+inputs:
+  dir:
+    description: 'Product context folder.'
+    required: false
+    default: 'product'
+  fail-under:
+    description: 'Fail if the readiness score is below this (empty = only errors fail).'
+    required: false
+    default: ''
+  sarif:
+    description: 'Write a SARIF file to this path.'
+    required: false
+    default: ''
+runs:
+  using: 'composite'
+  steps:
+    - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+      with:
+        node-version: '22'
+    - name: Validate product context
+      shell: bash
+      env:
+        PM: ${{ github.action_path }}/bin/product-md.js
+        DIR: ${{ inputs.dir }}
+        FAIL: ${{ inputs.fail-under }}
+        SARIF: ${{ inputs.sarif }}
+      run: |
+        set -euo pipefail
+        args=(validate --dir "$DIR" --no-color)
+        [[ -n "$FAIL" ]] && args+=(--fail-under "$FAIL")
+        if [[ -n "$SARIF" ]]; then node "$PM" validate --dir "$DIR" --format sarif -o "$SARIF" || true; fi
+        node "$PM" validate --dir "$DIR" --format md >> "$GITHUB_STEP_SUMMARY" || true
+        node "$PM" "${args[@]}"

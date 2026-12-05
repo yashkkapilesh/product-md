@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yashkkapilesh/product-md/blob/main/schema/strategy.schema.json",
+  "title": "product.md 0.1: strategy.md front matter",
+  "description": "Where the product is going this horizon, the bets that get it there, and what it will not do. Required body sections: ## Vision, ## Bets.",
+  "type": "object",
+  "required": [
+    "horizon",
+    "updated"
+  ],
+  "properties": {
+    "horizon": {
+      "description": "Period the strategy covers, e.g. 2027-H1.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 40,
+      "examples": [
+        "2027-H1"
+      ]
+    },
+    "updated": {
+      "description": "Last reviewed, YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "format": "date",
+      "examples": [
+        "2026-11-28"
+      ]
+    },
+    "owner": {
+      "description": "Accountable role.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "Head of Product"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

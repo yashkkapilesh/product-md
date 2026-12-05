@@ -1,0 +1,46 @@
+# Parcelpoint metrics, refreshed every Monday from Looker.
+updated: 2026-11-30
+
+north_star:
+  id: on-time-deliveries
+  name: On-time deliveries per week
+  definition: Orders delivered inside the promised slot, Monday to Sunday, across all live stores.
+  current: 18400
+  target: 30000
+  unit: deliveries/week
+  direction: up
+  owner: Group PM
+  source: "Looker: Deliveries > On-time weekly"
+
+metrics:
+  - id: activation-rate
+    name: Store activation rate
+    definition: Share of new stores that complete their first paid delivery within 14 days of signup.
+    current: 41
+    target: 65
+    unit: "%"
+    owner: Growth PM
+    source: "Looker: Onboarding funnel"
+  - id: drops-per-run
+    name: Drops per run
+    definition: Median number of completed deliveries per planned van run.
+    current: 11.2
+    target: 14
+    unit: drops
+    owner: Routing PM
+    source: "Warehouse: runs_daily"
+  - id: slot-oversell-rate
+    name: Slot oversell rate
+    definition: Share of slots where confirmed orders exceeded capacity at dispatch time.
+    current: 2.4
+    target: 0.5
+    unit: "%"
+    direction: down
+    owner: Routing PM
+  - id: Checkout_Coverage
+    name: Checkout coverage
+    definition: Share of live stores whose online shop shows the Parcelpoint slot picker at checkout.
+    current: 78
+    unit: "%"
+    owner: Platform PM
+    source: "Looker: Integrations"

@@ -1,0 +1,32 @@
+product-md  Lumen Notes  product/
+
+26 fields still blank
+6 of 6 cards filed in product/, 26 of 46 fields blank. Ready means 80 or more
+and no errors.
+
+  Readiness  48/100  ##########..........  ready at 80
+
+  Card                    File                       Filled  Blank
+  Lumen Notes             product.md                   6/10  Problem, Solution,…
+  Strategy                strategy.md                   3/7  Vision, Bets, Not…
+  Metrics                 metrics.yaml                  3/9  North star, Defini…
+  Clinic Owner            personas/clinic-owner.md      2/8  Role, Segment, Sha…
+  Physio                  personas/physio.md            2/8  Role, Segment, Sha…
+  Decisions               decisions/                    4/4  -
+
+Findings  0 errors, 9 warnings
+  metrics.yaml:4          PMD006  north_star has no current, target, unit,
+                                  source.
+  metrics.yaml:6          PMD011  3 lines still hold template text (first on
+                                  line 6).
+  metrics.yaml:15         PMD006  metric activation-rate has no current, target,
+                                  source.
+  clinic-owner.md:1       PMD006  Blank: segment, share.
+  clinic-owner.md:4       PMD011  4 lines still hold template text (first on
+                                  line 4).
+  physio.md:1             PMD006  Blank: segment, share.
+  physio.md:4             PMD011  4 lines still hold template text (first on
+                                  line 4).
+  product.md:15           PMD011  5 lines still hold template text (first on
+                                  line 15).
+  …and 1 more. Run product-md validate for all of them.

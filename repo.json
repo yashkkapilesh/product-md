@@ -1,0 +1,6 @@
+{
+  "name": "product-md",
+  "description": "product.md: an open standard for a /product/ folder (product, personas, metrics, strategy, decisions) that every agent and PM tool can read. npx product-md init scaffolds it, validate scores it out of 100 with a product.md-ready badge, and a zero-dep Product Context MCP server serves it to agents. Local, deterministic.",
+  "topics": ["product-management", "product-context", "mcp-server", "ai-agents", "claude-code", "specification", "json-schema", "personas", "product-strategy", "metrics", "cli", "nodejs"],
+  "homepage": ""
+}

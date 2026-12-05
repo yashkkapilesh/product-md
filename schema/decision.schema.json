@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yashkkapilesh/product-md/blob/main/schema/decision.schema.json",
+  "title": "product.md 0.1: decisions/NNNN-title.md front matter",
+  "description": "Product decision records, one per file, numbered. Compatible with decision-ledger. Required body sections: ## Context, ## Decision.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "status",
+    "date"
+  ],
+  "properties": {
+    "id": {
+      "description": "Decision number, equal to the NNNN file name prefix.",
+      "type": "integer",
+      "minimum": 1,
+      "examples": [
+        "7"
+      ]
+    },
+    "title": {
+      "description": "The decision as a short statement.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 200,
+      "examples": [
+        "Charge per delivery, not per seat"
+      ]
+    },
+    "status": {
+      "description": "Lifecycle status.",
+      "type": "string",
+      "enum": [
+        "proposed",
+        "accepted",
+        "superseded",
+        "deprecated",
+        "rejected"
+      ],
+      "examples": [
+        "accepted"
+      ]
+    },
+    "date": {
+      "description": "Date decided, YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "format": "date",
+      "examples": [
+        "2026-09-14"
+      ]
+    },
+    "owner": {
+      "description": "Accountable role.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "PM"
+      ]
+    },
+    "supersedes": {
+      "description": "Numbers of decisions this one replaces.",
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "number"
+        ]
+      },
+      "examples": [
+        "[3]"
+      ]
+    },
+    "superseded_by": {
+      "description": "Numbers of decisions that replace this one.",
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "number"
+        ]
+      },
+      "examples": [
+        "[9]"
+      ]
+    },
+    "tags": {
+      "description": "Free tags.",
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "number"
+        ]
+      },
+      "examples": [
+        "[pricing]"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

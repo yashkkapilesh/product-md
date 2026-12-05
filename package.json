@@ -1,0 +1,59 @@
+{
+  "name": "product-md",
+  "version": "0.1.0",
+  "description": "product.md: an open standard for the /product/ folder (product, personas, metrics, strategy, decisions) that every agent and PM tool can read. Scaffolder, validator with a readiness score, JSON Schemas and a Product Context MCP server.",
+  "type": "module",
+  "bin": {
+    "product-md": "bin/product-md.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "schema/",
+    "skill/",
+    "examples/parcelpoint/",
+    "SPEC.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/lint.js",
+    "check": "npm run lint && npm test",
+    "examples": "node scripts/build-examples.js",
+    "demo": "node bin/product-md.js demo"
+  },
+  "keywords": [
+    "product-management",
+    "product-context",
+    "mcp",
+    "mcp-server",
+    "agents",
+    "claude-code",
+    "personas",
+    "metrics",
+    "strategy",
+    "json-schema",
+    "specification",
+    "cli"
+  ],
+  "author": "yashkkapilesh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashkkapilesh/product-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yashkkapilesh/product-md/issues"
+  },
+  "homepage": "https://github.com/yashkkapilesh/product-md#readme"
+}

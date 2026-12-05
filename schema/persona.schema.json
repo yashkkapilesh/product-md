@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yashkkapilesh/product-md/blob/main/schema/persona.schema.json",
+  "title": "product.md 0.1: personas/<id>.md front matter",
+  "description": "One file per persona: who they are, what they are trying to get done and what gets in the way. Required body sections: ## Goals, ## Pains.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "role"
+  ],
+  "properties": {
+    "id": {
+      "description": "kebab-case id, equal to the file name.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 64,
+      "examples": [
+        "store-owner"
+      ]
+    },
+    "name": {
+      "description": "Persona name (an archetype, not a real customer).",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "Independent store owner"
+      ]
+    },
+    "role": {
+      "description": "Job title or role.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "Owner-operator"
+      ]
+    },
+    "segment": {
+      "description": "Market or customer segment.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "1 to 3 stores"
+      ]
+    },
+    "share": {
+      "description": "Approximate share of users or revenue, in percent.",
+      "type": [
+        "number",
+        "string"
+      ],
+      "minimum": 0,
+      "maximum": 100,
+      "examples": [
+        "55"
+      ]
+    },
+    "updated": {
+      "description": "Last reviewed, YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "format": "date",
+      "examples": [
+        "2026-10-02"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

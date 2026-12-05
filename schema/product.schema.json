@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yashkkapilesh/product-md/blob/main/schema/product.schema.json",
+  "title": "product.md 0.1: product.md front matter",
+  "description": "What the product is, for whom, and the problem it solves. The one file every agent reads first. Required body sections: ## Problem, ## Solution, ## Users.",
+  "type": "object",
+  "required": [
+    "name",
+    "one_liner",
+    "stage",
+    "owner",
+    "updated"
+  ],
+  "properties": {
+    "name": {
+      "description": "Product name as customers know it.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "Parcelpoint"
+      ]
+    },
+    "one_liner": {
+      "description": "What it does and for whom, in one plain sentence of at most 140 characters.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 140,
+      "examples": [
+        "Delivery slots and routing for independent grocers."
+      ]
+    },
+    "stage": {
+      "description": "Lifecycle stage.",
+      "type": "string",
+      "enum": [
+        "idea",
+        "discovery",
+        "build",
+        "beta",
+        "ga",
+        "mature",
+        "sunset"
+      ],
+      "examples": [
+        "beta"
+      ]
+    },
+    "owner": {
+      "description": "Accountable role (PM, Head of Product), not a person, so the file survives team changes.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "Group PM"
+      ]
+    },
+    "updated": {
+      "description": "Last reviewed, YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "format": "date",
+      "examples": [
+        "2026-11-20"
+      ]
+    },
+    "personas": {
+      "description": "Persona ids, each with a file in personas/<id>.md.",
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "number"
+        ]
+      },
+      "examples": [
+        "[store-owner, ops-manager]"
+      ]
+    },
+    "category": {
+      "description": "Market category in plain words.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "maxLength": 80,
+      "examples": [
+        "Last-mile delivery software"
+      ]
+    },
+    "links": {
+      "description": "Website, docs, dashboards.",
+      "type": "array",
+      "items": {
+        "type": [
+          "string",
+          "number"
+        ]
+      },
+      "examples": [
+        "[https://example.com]"
+      ]
+    },
+    "spec": {
+      "description": "product.md spec version this folder follows.",
+      "type": [
+        "string",
+        "number"
+      ],
+      "examples": [
+        "0.1"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,33 @@
+91/100  One error from product.md-ready
+
+product/metrics.yaml:40  error PMD008 metric-ids
+    metric Checkout_Coverage: id "Checkout_Coverage" is not kebab-case.
+    Fix: Use lower-case words joined by hyphens, e.g. checkout-coverage.
+product/decisions/0003-overnight-route-planning.md:1  warning PMD006 recommended
+    Blank: ## Consequences.
+    Fix: Fill it in; see SPEC.md (Decision) for what goes there.
+product/decisions/0003-overnight-route-planning.md:6  warning PMD013 owner-role
+    owner "Maya Okafor" looks like a person.
+    Fix: Use the role instead, e.g. "Group PM".
+product/metrics.yaml:32  warning PMD006 recommended
+    metric slot-oversell-rate has no source.
+    Fix: Fill in the blank fields.
+product/metrics.yaml:40  warning PMD006 recommended
+    metric Checkout_Coverage has no target.
+    Fix: Add a target for this horizon, so agents can tell good from bad.
+product/personas/ops-manager.md:1  warning PMD006 recommended
+    Blank: ## Quotes.
+    Fix: Fill it in; see SPEC.md (Persona) for what goes there.
+product/product.md:7  warning PMD007 persona-links
+    Persona "driver" is listed but personas/driver.md is not filed.
+    Fix: Run product-md init --only personas --persona driver, or remove it from
+    the list.
+product/strategy.md:14  warning PMD009 bet-metrics
+    Bet "Saturday capacity" names no metric.
+    Fix: End the bullet with "(metric: <id>)" using an id from metrics.yaml.
+product/strategy.md:14  warning PMD009 bet-metrics
+    Bet "Checkout everywhere" points at metric "checkout-coverage", which is not
+    in metrics.yaml.
+    Fix: Add "checkout-coverage" to metrics.yaml or fix the id.
+
+1 error, 8 warnings. Not ready yet: ready means 80 or more and no errors.

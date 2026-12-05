@@ -1,0 +1,29 @@
+name: New check or spec field
+description: Propose a validation rule, or a field or section for the product.md spec
+labels: [rule]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Validation rule (PMD0xx), New spec field or section, Change to an existing field]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What goes wrong without it? Which agent or tool needs it?
+    validations:
+      required: true
+  - type: textarea
+    id: positive
+    attributes:
+      label: Example that SHOULD pass or be flagged
+      render: markdown
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Default severity (rules)
+      options: [error, warning, n/a]

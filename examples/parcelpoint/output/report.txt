@@ -1,0 +1,29 @@
+product-md  Parcelpoint  product/
+
+One error from product.md-ready
+6 of 7 cards filed in product/, 4 of 46 fields blank, driver.md missing. Ready
+means 80 or more and no errors.
+
+  Readiness  91/100  ##################..  ready at 80 with 0 errors (1 now)
+
+  Card                    File                       Filled  Blank
+  Parcelpoint             product.md                  10/10  -
+  Strategy                strategy.md                   7/7  -
+  Metrics                 metrics.yaml                  7/9  Targets, Sources
+  Independent store owner personas/store-owner.md       8/8  -
+  Operations manager      personas/ops-manager.md       7/8  Quotes
+  driver                  personas/driver.md        missing  not filed
+  Decisions               decisions/                    3/4  Complete
+
+Findings  1 error, 8 warnings
+  metrics.yaml:40         PMD008  metric Checkout_Coverage: id
+                                  "Checkout_Coverage" is not kebab-case.
+  0003-overnight-route-p… PMD006  Blank: ## Consequences.
+  0003-overnight-route-p… PMD013  owner "Maya Okafor" looks like a person.
+  metrics.yaml:32         PMD006  metric slot-oversell-rate has no source.
+  metrics.yaml:40         PMD006  metric Checkout_Coverage has no target.
+  ops-manager.md:1        PMD006  Blank: ## Quotes.
+  product.md:7            PMD007  Persona "driver" is listed but
+                                  personas/driver.md is not filed.
+  strategy.md:14          PMD009  Bet "Saturday capacity" names no metric.
+  …and 1 more. Run product-md validate for all of them.

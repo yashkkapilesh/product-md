@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yashkkapilesh/product-md/blob/main/schema/metrics.schema.json",
+  "title": "product.md 0.1: metrics.yaml",
+  "description": "The north star and the metrics under it, with definitions, current values, targets and sources.",
+  "type": "object",
+  "required": [
+    "updated",
+    "north_star"
+  ],
+  "properties": {
+    "updated": {
+      "description": "Last refreshed, YYYY-MM-DD.",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "format": "date",
+      "examples": [
+        "2026-11-30"
+      ]
+    },
+    "north_star": {
+      "$ref": "#/$defs/metric"
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric"
+      }
+    }
+  },
+  "$defs": {
+    "metric": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "definition"
+      ],
+      "properties": {
+        "id": {
+          "description": "kebab-case id that strategy bets and other tools refer to.",
+          "type": [
+            "string",
+            "number"
+          ],
+          "maxLength": 64,
+          "examples": [
+            "weekly-orders"
+          ]
+        },
+        "name": {
+          "description": "Human name.",
+          "type": [
+            "string",
+            "number"
+          ],
+          "maxLength": 80,
+          "examples": [
+            "Weekly delivered orders"
+          ]
+        },
+        "definition": {
+          "description": "Exactly what is counted, so two people get the same number.",
+          "type": [
+            "string",
+            "number"
+          ],
+          "maxLength": 400,
+          "examples": [
+            "Orders marked delivered, Monday to Sunday, all stores."
+          ]
+        },
+        "current": {
+          "description": "Latest value.",
+          "type": [
+            "number",
+            "string"
+          ],
+          "examples": [
+            "18400"
+          ]
+        },
+        "target": {
+          "description": "Target for the strategy horizon.",
+          "type": [
+            "number",
+            "string"
+          ],
+          "examples": [
+            "30000"
+          ]
+        },
+        "unit": {
+          "description": "Unit of current and target.",
+          "type": [
+            "string",
+            "number"
+          ],
+          "maxLength": 40,
+          "examples": [
+            "orders/week"
+          ]
+        },
+        "direction": {
+          "description": "Whether up or down is good (default up).",
+          "type": "string",
+          "enum": [
+            "up",
+            "down"
+          ],
+          "examples": [
+            "up"
+          ]
+        },
+        "owner": {
+          "description": "Accountable role.",
+          "type": [
+            "string",
+            "number"
+          ],
+          "maxLength": 80,
+          "examples": [
+            "Growth PM"
+          ]
+        },
+        "source": {
+          "description": "Where the number comes from (dashboard, query, table).",
+          "type": [
+            "string",
+            "number"
+          ],
+          "maxLength": 200,
+          "examples": [
+            "Looker: Orders weekly"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,22 @@
+# Lumen Notes metrics. Spec: product.md 0.1, metrics.yaml.
+updated: 2026-12-05
+
+north_star:
+  id: north-star
+  name: "TODO: the one number that shows customers get value"
+  definition: "TODO: exactly what is counted, and over which period"
+  current:
+  target:
+  unit:
+  owner: PM
+  source:
+
+metrics:
+  - id: activation-rate
+    name: Activation rate
+    definition: "TODO: share of new accounts that reach the first moment of value within 14 days"
+    current:
+    target:
+    unit: "%"
+    owner: PM
+    source:

@@ -1,0 +1,500 @@
+{
+  "tool": "product-md",
+  "version": "0.1.0",
+  "spec": "0.1",
+  "project": "Parcelpoint",
+  "folder": "product",
+  "date": "2026-12-05",
+  "score": 91,
+  "ready": false,
+  "finding": "One error from product.md-ready",
+  "errors": 1,
+  "warnings": 8,
+  "parts": [
+    {
+      "kind": "product",
+      "title": "product.md",
+      "weight": 30,
+      "completeness": 1,
+      "points": 30
+    },
+    {
+      "kind": "persona",
+      "title": "personas/",
+      "weight": 20,
+      "completeness": 0.625,
+      "points": 12.5
+    },
+    {
+      "kind": "metrics",
+      "title": "metrics.yaml",
+      "weight": 20,
+      "completeness": 0.9444444444444444,
+      "points": 18.9
+    },
+    {
+      "kind": "strategy",
+      "title": "strategy.md",
+      "weight": 20,
+      "completeness": 1,
+      "points": 20
+    },
+    {
+      "kind": "decision",
+      "title": "decisions/",
+      "weight": 10,
+      "completeness": 0.96875,
+      "points": 9.7
+    }
+  ],
+  "cards": [
+    {
+      "kind": "product",
+      "title": "Parcelpoint",
+      "call": "PMD 1",
+      "file": "product/product.md",
+      "filed": true,
+      "slots": [
+        {
+          "label": "Name",
+          "value": "Parcelpoint",
+          "fill": 1
+        },
+        {
+          "label": "One-liner",
+          "value": "Delivery slots, routing and proof of delivery for independe…",
+          "fill": 1
+        },
+        {
+          "label": "Stage",
+          "value": "beta",
+          "fill": 1
+        },
+        {
+          "label": "Owner",
+          "value": "Group PM",
+          "fill": 1
+        },
+        {
+          "label": "Updated",
+          "value": "2026-11-20",
+          "fill": 1
+        },
+        {
+          "label": "Personas",
+          "value": "store-owner, ops-manager, driver",
+          "fill": 1
+        },
+        {
+          "label": "Problem",
+          "value": "Independent grocers lose online orders because they cannot…",
+          "fill": 1
+        },
+        {
+          "label": "Solution",
+          "value": "Parcelpoint gives the store a slot calendar that never over…",
+          "fill": 1
+        },
+        {
+          "label": "Users",
+          "value": "3 items: Buyers: store owners and operations managers at in…",
+          "fill": 1
+        },
+        {
+          "label": "Non-goals",
+          "value": "3 items: Running our own driver fleet or marketplace of cou…",
+          "fill": 1
+        }
+      ],
+      "completeness": 1
+    },
+    {
+      "kind": "strategy",
+      "title": "Strategy",
+      "call": "PMD 4",
+      "file": "product/strategy.md",
+      "filed": true,
+      "slots": [
+        {
+          "label": "Horizon",
+          "value": "2027-H1",
+          "fill": 1
+        },
+        {
+          "label": "Updated",
+          "value": "2026-11-28",
+          "fill": 1
+        },
+        {
+          "label": "Owner",
+          "value": "Head of Product",
+          "fill": 1
+        },
+        {
+          "label": "Vision",
+          "value": "Every independent grocer can promise a delivery time as con…",
+          "fill": 1
+        },
+        {
+          "label": "Bets",
+          "value": "4 bets, 3 tied to a metric",
+          "fill": 1
+        },
+        {
+          "label": "Not doing",
+          "value": "2 items: No courier marketplace this half, even though two…",
+          "fill": 1
+        },
+        {
+          "label": "Principles",
+          "value": "2 items: A promised slot is sacred: when in doubt, show les…",
+          "fill": 1
+        }
+      ],
+      "completeness": 1
+    },
+    {
+      "kind": "metrics",
+      "title": "Metrics",
+      "call": "PMD 3",
+      "file": "product/metrics.yaml",
+      "filed": true,
+      "slots": [
+        {
+          "label": "Updated",
+          "value": "2026-11-30",
+          "fill": 1
+        },
+        {
+          "label": "North star",
+          "value": "On-time deliveries per week",
+          "fill": 1
+        },
+        {
+          "label": "Definition",
+          "value": "Orders delivered inside the promised slot, Monday to Sunday…",
+          "fill": 1
+        },
+        {
+          "label": "Current",
+          "value": "18,400 deliveries/week",
+          "fill": 1
+        },
+        {
+          "label": "Target",
+          "value": "30,000 deliveries/week",
+          "fill": 1
+        },
+        {
+          "label": "Metrics",
+          "value": "4 under the north star",
+          "fill": 1
+        },
+        {
+          "label": "Targets",
+          "value": "3 of 4",
+          "fill": 0.75,
+          "note": "1 blank"
+        },
+        {
+          "label": "Owners",
+          "value": "4 of 4",
+          "fill": 1
+        },
+        {
+          "label": "Sources",
+          "value": "3 of 4",
+          "fill": 0.75,
+          "note": "1 blank"
+        }
+      ],
+      "completeness": 0.9444444444444444
+    },
+    {
+      "kind": "persona",
+      "title": "Independent store owner",
+      "call": "PMD 2",
+      "file": "product/personas/store-owner.md",
+      "filed": true,
+      "slots": [
+        {
+          "label": "Name",
+          "value": "Independent store owner",
+          "fill": 1
+        },
+        {
+          "label": "Role",
+          "value": "Owner-operator",
+          "fill": 1
+        },
+        {
+          "label": "Segment",
+          "value": "1 to 3 stores",
+          "fill": 1
+        },
+        {
+          "label": "Share",
+          "value": "55",
+          "fill": 1
+        },
+        {
+          "label": "Updated",
+          "value": "2026-10-02",
+          "fill": 1
+        },
+        {
+          "label": "Goals",
+          "value": "3 items: Take more online orders without hiring a dispatche…",
+          "fill": 1
+        },
+        {
+          "label": "Pains",
+          "value": "3 items: Oversold Saturday slots that turn into apology cal…",
+          "fill": 1
+        },
+        {
+          "label": "Quotes",
+          "value": "2 items: \"I don't need another dashboard. I need Saturday t…",
+          "fill": 1
+        }
+      ],
+      "completeness": 1
+    },
+    {
+      "kind": "persona",
+      "title": "Operations manager",
+      "call": "PMD 2",
+      "file": "product/personas/ops-manager.md",
+      "filed": true,
+      "slots": [
+        {
+          "label": "Name",
+          "value": "Operations manager",
+          "fill": 1
+        },
+        {
+          "label": "Role",
+          "value": "Operations manager",
+          "fill": 1
+        },
+        {
+          "label": "Segment",
+          "value": "4 to 10 stores",
+          "fill": 1
+        },
+        {
+          "label": "Share",
+          "value": "30",
+          "fill": 1
+        },
+        {
+          "label": "Updated",
+          "value": "2026-10-02",
+          "fill": 1
+        },
+        {
+          "label": "Goals",
+          "value": "3 items: One view of capacity across all stores for the wee…",
+          "fill": 1
+        },
+        {
+          "label": "Pains",
+          "value": "2 items: Copying orders from three shop admin panels into a…",
+          "fill": 1
+        },
+        {
+          "label": "Quotes",
+          "value": "",
+          "fill": 0,
+          "note": "blank"
+        }
+      ],
+      "completeness": 0.875
+    },
+    {
+      "kind": "persona",
+      "title": "driver",
+      "call": "PMD 2",
+      "file": "product/personas/driver.md",
+      "filed": false,
+      "slots": [
+        {
+          "label": "Name",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Role",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Segment",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Share",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Updated",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Goals",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Pains",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        },
+        {
+          "label": "Quotes",
+          "value": "",
+          "fill": 0,
+          "note": "not filed"
+        }
+      ],
+      "completeness": 0
+    },
+    {
+      "kind": "decisions",
+      "title": "Decisions",
+      "call": "PMD 5",
+      "file": "product/decisions/",
+      "filed": true,
+      "slots": [
+        {
+          "label": "Records",
+          "value": "4 filed",
+          "fill": 1
+        },
+        {
+          "label": "Latest",
+          "value": "2026-11-14 No courier marketplace in 2027-H1",
+          "fill": 1
+        },
+        {
+          "label": "In force",
+          "value": "4 accepted",
+          "fill": 1
+        },
+        {
+          "label": "Complete",
+          "value": "3 of 4",
+          "fill": 0.96875,
+          "note": "1 incomplete"
+        }
+      ],
+      "completeness": 0.96875
+    }
+  ],
+  "findings": [
+    {
+      "rule": "PMD008",
+      "name": "metric-ids",
+      "severity": "error",
+      "title": "Metric id problem",
+      "file": "product/metrics.yaml",
+      "line": 40,
+      "message": "metric Checkout_Coverage: id \"Checkout_Coverage\" is not kebab-case.",
+      "fix": "Use lower-case words joined by hyphens, e.g. checkout-coverage."
+    },
+    {
+      "rule": "PMD006",
+      "name": "recommended",
+      "severity": "warning",
+      "title": "Recommended field or section blank",
+      "file": "product/decisions/0003-overnight-route-planning.md",
+      "line": 1,
+      "message": "Blank: ## Consequences.",
+      "fix": "Fill it in; see SPEC.md (Decision) for what goes there."
+    },
+    {
+      "rule": "PMD013",
+      "name": "owner-role",
+      "severity": "warning",
+      "title": "Owner is a person, not a role",
+      "file": "product/decisions/0003-overnight-route-planning.md",
+      "line": 6,
+      "message": "owner \"Maya Okafor\" looks like a person.",
+      "fix": "Use the role instead, e.g. \"Group PM\"."
+    },
+    {
+      "rule": "PMD006",
+      "name": "recommended",
+      "severity": "warning",
+      "title": "Recommended field or section blank",
+      "file": "product/metrics.yaml",
+      "line": 32,
+      "message": "metric slot-oversell-rate has no source.",
+      "fix": "Fill in the blank fields."
+    },
+    {
+      "rule": "PMD006",
+      "name": "recommended",
+      "severity": "warning",
+      "title": "Recommended field or section blank",
+      "file": "product/metrics.yaml",
+      "line": 40,
+      "message": "metric Checkout_Coverage has no target.",
+      "fix": "Add a target for this horizon, so agents can tell good from bad."
+    },
+    {
+      "rule": "PMD006",
+      "name": "recommended",
+      "severity": "warning",
+      "title": "Recommended field or section blank",
+      "file": "product/personas/ops-manager.md",
+      "line": 1,
+      "message": "Blank: ## Quotes.",
+      "fix": "Fill it in; see SPEC.md (Persona) for what goes there."
+    },
+    {
+      "rule": "PMD007",
+      "name": "persona-links",
+      "severity": "warning",
+      "title": "Persona link broken",
+      "file": "product/product.md",
+      "line": 7,
+      "message": "Persona \"driver\" is listed but personas/driver.md is not filed.",
+      "fix": "Run product-md init --only personas --persona driver, or remove it from the list."
+    },
+    {
+      "rule": "PMD009",
+      "name": "bet-metrics",
+      "severity": "warning",
+      "title": "Bet not tied to a metric",
+      "file": "product/strategy.md",
+      "line": 14,
+      "message": "Bet \"Saturday capacity\" names no metric.",
+      "fix": "End the bullet with \"(metric: <id>)\" using an id from metrics.yaml."
+    },
+    {
+      "rule": "PMD009",
+      "name": "bet-metrics",
+      "severity": "warning",
+      "title": "Bet not tied to a metric",
+      "file": "product/strategy.md",
+      "line": 14,
+      "message": "Bet \"Checkout everywhere\" points at metric \"checkout-coverage\", which is not in metrics.yaml.",
+      "fix": "Add \"checkout-coverage\" to metrics.yaml or fix the id."
+    }
+  ],
+  "context": {
+    "chars": 4381,
+    "tokens": 1096
+  }
+}
