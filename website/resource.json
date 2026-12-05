@@ -1,0 +1,17 @@
+{
+  "id": "product-md",
+  "title": "Product.md",
+  "category": "requirements-specs",
+  "summary": "Give every agent the same product context.",
+  "useCase": "Scaffold and validate a product-context folder covering product purpose, personas, metrics, strategy and decisions, then expose that context through an MCP server.",
+  "output": "A validated context bundle, readiness report, JSON Schemas, decision records, SARIF findings and share card.",
+  "platform": "Node CLI + MCP server",
+  "type": "tool",
+  "rank": -47,
+  "helpers": [],
+  "image": "assets/tools/product-md-900.webp",
+  "imageAlt": "Conceptual editorial cover for Product.md.",
+  "repository": "https://github.com/yashkkapilesh/product-md",
+  "download": "downloads/tools/product-md-source.zip",
+  "page": "resources/product-md.html"
+}
